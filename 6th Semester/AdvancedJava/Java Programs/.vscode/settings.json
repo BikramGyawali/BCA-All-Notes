@@ -1,0 +1,6 @@
+{
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.project.referencedLibraries": [
+        "Database/lib/mysql-connector-j-26.10.0.jar"
+    ]
+}
